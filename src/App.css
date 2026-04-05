@@ -1,0 +1,23 @@
+.app {
+  min-height: 100vh;
+  background: #f0f2f5;
+}
+
+.main-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 80px 24px 24px 24px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .main-content {
+    padding: 70px 16px 16px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-content {
+    padding: 65px 12px 12px 12px;
+  }
+}
